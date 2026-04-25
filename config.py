@@ -9,11 +9,11 @@ class Config:
     SESSION_TYPE = 'filesystem'
     PERMANENT_SESSION_LIFETIME = 3600
     
-    MYSQL_HOST = 'mysql-31759d63-healthtrack-ai.c.aivencloud.com'
-    MYSQL_USER = 'avnadmin'
-    MYSQL_PASSWORD = 'AVNS_FtSD_k6ig035d4OLhf7'   # Your actual password     from Aiven
-    MYSQL_DB = 'defaultdb'
-    MYSQL_PORT = 28139
+    MYSQL_HOST = os.environ.get('MYSQL_HOST') or 'localhost'
+MYSQL_USER = os.environ.get('MYSQL_USER') or 'root'
+MYSQL_PASSWORD = os.environ.get('MYSQL_PASSWORD') or ''
+MYSQL_DB = os.environ.get('MYSQL_DB') or 'healthtrack_ai'
+MYSQL_PORT = int(os.environ.get('MYSQL_PORT') or 3306)
     
     # Email configuration - must be set in environment
     MAIL_SERVER = os.environ.get('MAIL_SERVER') or 'smtp.gmail.com'
