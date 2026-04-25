@@ -7,3 +7,6 @@ joblib==1.4.0
 Werkzeug==3.0.0
 python-dotenv==1.0.0gunicorn==23.0.0 
 dnspython==2.6.1 
+gunicorn==23.0.0
+dnspython==2.6.1
+flask-mail==0.9.1
